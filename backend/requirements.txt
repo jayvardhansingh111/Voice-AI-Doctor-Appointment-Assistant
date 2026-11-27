@@ -1,0 +1,14 @@
+# Web API
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+python-dotenv>=1.0
+aiohttp>=3.9
+
+# Voice pipeline. Extras: websocket transport, Silero VAD, OpenAI-compatible client (used for Ollama),
+# ElevenLabs STT/TTS, faster-whisper STT, Piper TTS client.
+pipecat-ai[websocket,silero,openai,elevenlabs,whisper,piper]>=0.0.80
+
+# Local Piper voice server (the Pipecat Piper extra provides only the client).
+piper-tts>=1.2
+Flask>=3.0
